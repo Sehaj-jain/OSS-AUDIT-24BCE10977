@@ -22,5 +22,5 @@ To execute these scripts in your local Linux environment:
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)[your-username]/[your-repo-name].git
-   cd [your-repo-name]
+   git clone [https://github.com/](https://github.com/)[Sehaj-jain]/[OSS-AUDIT-24BCE10977].git
+   cd [OSS-AUDIT-24BCE10977]
